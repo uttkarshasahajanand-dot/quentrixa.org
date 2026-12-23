@@ -1,0 +1,26 @@
+# Operating system files
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+__MACOSX/
+Thumbs.db
+ehthumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*~
+
+# Temporary, backup and log files
+*.tmp
+*.bak
+*.bak-*
+*.old
+*.log
+
+# Cache
+.cache/

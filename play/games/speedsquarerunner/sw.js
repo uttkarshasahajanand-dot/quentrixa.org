@@ -1,0 +1,1 @@
+No Content: https://quentrixa.org/games/speedsquarerunner/sw.js
