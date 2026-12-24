@@ -55,7 +55,7 @@ googletag.cmd.push(function () {
 //         // Define the slot
 //         googletag
 //           .defineSlot(
-//             "/23201071713/tcz_v1_landing_top",
+//             "/23396527670/tcz_v1_landing_top",
 //             [[300, 250], [300, 600], [320, 480], [336, 280]],
 //             adDivId
 //           )
