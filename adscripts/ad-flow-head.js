@@ -16,6 +16,8 @@
   if (!cfg) return;
 
   var appEntry = false;
+  // Read before resolveAppVisitor() removes utm_source from the address bar.
+  var utmEntry = /[?&]utm_[a-z_]+=/i.test(location.search);
 
   window.googletag = window.googletag || { cmd: [] };
   var gt = window.googletag;
@@ -30,6 +32,7 @@
     flowPage: !!(cfg.adsEnabled && cfg.adFlowEnabled),
     isApp: resolveAppVisitor(cfg.adFlow && cfg.adFlow.appUtmSource),
     isAppEntry: false,
+    isUtmEntry: utmEntry,
     banners: [],
     inter: null,
     reward: null,

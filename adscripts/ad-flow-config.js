@@ -5,7 +5,8 @@
  *  Footer links are excluded (no loader, no ads).
  *
  *  UTM (?utm_source=app):
- *    page load / every page change: no rewarded ad
+ *    opening any utm_* link:        rewarded ad on page load (mobile + desktop)
+ *    later pages without utm_*:     no rewarded ad on load
  *    mobile first 5 card clicks:    rewarded
  *    mobile later clicks:           destination directly
  *    desktop/laptop clicks:         destination directly
@@ -28,8 +29,8 @@ window.SITE = window.SITE || {
     appUtmSource: 'app',
     /** Hide the full-page loader for UTM and direct visitors. */
     loaderEnabled: false,
-    /** UTM: never open rewarded ads automatically on page load. */
-    autoPlay: 'app-entry',
+    /** Rewarded ad on page load only when the opened URL has a utm_* tag. */
+    autoPlay: 'utm-entry',
     /** UTM onclick rewards are available only on mobile devices. */
     appRewardMobileOnly: true,
     /** UTM: show rewarded ads only on the first N content clicks per session. */

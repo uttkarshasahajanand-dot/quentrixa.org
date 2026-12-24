@@ -4,7 +4,7 @@
  *  Full-page loader is config-controlled and currently disabled for all flows.
  *  Footer links are excluded (no loader, no ads).
  *
- *  UTM:   page load / page change -> no rewarded ad
+ *  UTM:   opening a utm_* link -> rewarded ad on page load
  *         first configured clicks -> loader -> rewarded (no Watch Ad popup)
  *         later card clicks        -> destination directly
  *  Direct: click 1,4,7… -> loader -> Watch Ad popup -> reward -> destination
@@ -118,6 +118,7 @@
 function autoPlayHere() {
   var mode = ads.cfg.adFlow.autoPlay;
   var mobileOk = !ads.cfg.adFlow.appRewardMobileOnly || isMobileVisitor();
+  if (mode === 'utm-entry') return ads.isUtmEntry;
   if (mode === 'app-session') return ads.isApp && mobileOk;
   if (mode === 'app-entry') return ads.isAppEntry && mobileOk;
   return false;
